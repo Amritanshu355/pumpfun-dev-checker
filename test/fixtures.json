@@ -1,0 +1,41 @@
+{
+  "creator": {
+    "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+    "creator": "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+    "fee_recipient": "2QWRPi4ytjCnBpu1wm3RTMa1KcAdoDYWtQkTXa8d9R31",
+    "launches": 1,
+    "graduations": 1,
+    "graduation_rate_pct": 100,
+    "creator_pct_now": null,
+    "launchpad": "pump.fun",
+    "read_from": "the pump.fun curve (creator) and Jupiter (their record)",
+    "more": "/v1/memecoin/creator/AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv"
+  },
+  "creator-trades": {
+    "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+    "creator": "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+    "trades": [
+      {
+        "at": "2026-11-28T17:57:38.000Z",
+        "side": "buy",
+        "tokens": 20784504,
+        "sol": 0.6153,
+        "signature": "3TQ56qXeGVhA45hUyUrYDy88xScT2jzQthLfo9uwuzsgnTUtTzhDzyaV4QUhTnrpwSVDms59PXWTn5E5KTXMRZrs"
+      },
+      {
+        "at": "2026-11-28T17:58:10.000Z",
+        "side": "sell",
+        "tokens": 20784504,
+        "sol": 1.3703,
+        "signature": "5Vw8EmJ5ggWHeNjsa94aG6nmurukKuMVc9a9948jYvtyS6u3CvXuG9Bqfht2eyMhLZJX8kGCn86JHBuNfuNnxC9i"
+      }
+    ],
+    "bought_sol": 0.6153,
+    "sold_sol": 1.3703,
+    "creator_sold": true,
+    "sold_pct_of_bought": 100,
+    "transactions_read": 2,
+    "fully_read": true,
+    "source": "The creator's own token account for this coin: every transaction that touched it, read on chain."
+  }
+}

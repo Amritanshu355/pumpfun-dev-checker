@@ -1,0 +1,48 @@
+{
+  "name": "pumpfun-dev-checker",
+  "version": "1.0.0",
+  "description": "Check the dev behind any pump.fun coin: how many coins they launched and graduated before, and whether they sold. Did the dev dump? CLI and Node library. Powered by memecoinapi.com.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "pumpfun-dev-checker": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "memecoin",
+    "solana",
+    "pumpfun",
+    "pump-fun",
+    "crypto",
+    "memecoin-api",
+    "solana-api",
+    "nodejs",
+    "cli",
+    "web3",
+    "dev-checker",
+    "dev-sold",
+    "creator",
+    "rug-check",
+    "serial-rugger",
+    "memecoin-safety",
+    "pumpfun-api",
+    "token-creator"
+  ],
+  "homepage": "https://memecoinapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/pumpfun-dev-checker.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
