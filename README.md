@@ -7,13 +7,13 @@ Check the dev behind any pump.fun coin: how many coins they launched and graduat
   &nbsp;<a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a>
 </p>
 
-![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![npm version](https://img.shields.io/npm/v/pumpfun-dev-checker?color=14f195)](https://www.npmjs.com/package/pumpfun-dev-checker) [![npm downloads](https://img.shields.io/npm/dm/pumpfun-dev-checker)](https://www.npmjs.com/package/pumpfun-dev-checker) ![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 ## Quick start
 
 ```bash
 export MEMECOINAPI_KEY=c2a_your_key        # PowerShell: $env:MEMECOINAPI_KEY="c2a_your_key"
-npx github:blixtrade/pumpfun-dev-checker --help
+npx pumpfun-dev-checker --help
 ```
 
 Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call costs a fraction of a cent from your credit; see [pricing](https://memecoinapi.com/pricing).
@@ -21,7 +21,7 @@ Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call 
 ## Use it from the terminal
 
 ```bash
-npx github:blixtrade/pumpfun-dev-checker 8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump
+npx pumpfun-dev-checker 8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump
 ```
 
 Add `--json` to any command for the raw answer.
@@ -42,7 +42,7 @@ WHEN     SIDE  SOL    TOKENS
 ## Use it from Node
 
 ```bash
-npm install github:blixtrade/pumpfun-dev-checker
+npm install pumpfun-dev-checker
 ```
 
 ```js
